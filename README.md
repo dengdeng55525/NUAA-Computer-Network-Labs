@@ -19,3 +19,7 @@
 - `.pkt`：Cisco Packet Tracer 拓扑文件。
 - `.cpp`：PING 程序源代码。
 - `.exe` / `.pdb`：原实验提交中保留的编译产物和调试文件。
+
+## 许可证
+
+本仓库采用 MIT License 开源。
