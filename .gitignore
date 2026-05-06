@@ -1,0 +1,11 @@
+# Python/cache artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Original compressed source package is unpacked in the repository; keep local archives untracked.
+*源程序.zip
